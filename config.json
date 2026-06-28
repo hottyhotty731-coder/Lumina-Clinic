@@ -1,0 +1,25 @@
+{
+  "clinicName": "Lumina Clinic",
+  "authKey": "lumina2026",
+  "manifesto": "Age is a biological artifact. Lumina provides the architectural restructuring of human chronological decline, enabling our clients to achieve absolute cellular sovereignty.",
+  "heroVideo": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=1200",
+  "heroPoster": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=1200",
+  "experienceImages": [
+    { "id": "villas", "url": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&q=80&w=1200", "title": "Private Villas" },
+    { "id": "suites", "url": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=1200", "title": "Regenerative Suites" }
+  ],
+  "locations": [
+    {
+      "city": "Zurich",
+      "address": "Bahnhofstrasse 1, 8001 Zürich, Switzerland"
+    },
+    {
+      "city": "Kyoto",
+      "address": "Arashiyama, Ukyo Ward, Kyoto, Japan"
+    },
+    {
+      "city": "Aspen",
+      "address": "Red Mountain, Aspen, Colorado, USA"
+    }
+  ]
+}
